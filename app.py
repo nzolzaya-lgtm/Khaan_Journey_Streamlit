@@ -183,7 +183,7 @@ with st.expander("Монгол хэлний хавсралт"):
 st.subheader("Places Owned by This Khan")
 st.caption("Interactive map showing key locations")
 
-m = folium.Map(location=[47.0, 105.0], zoom_start=5, tiles=MAP_TILES, control_scale=True)
+m = folium.Map(location=[47.0, 105.0], zoom_start=5, tiles=MAP_TILES, attr=MAP_ATTRIBUTION, control_scale=True)
 for place in khan["places"]:
     label = f"{place['name_en']}<br>{place['desc_en']}"
     folium.Marker(
