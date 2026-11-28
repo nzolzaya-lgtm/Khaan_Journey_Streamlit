@@ -4,7 +4,6 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 import folium
-from streamlit_folium import folium_st
 
 # Khan data with bilingual support (English and Mongolian)
 KHANS = [
@@ -192,7 +191,7 @@ for place in khan["places"]:
         popup=label,
         icon=folium.Icon(color="red", icon="map-marker", prefix="fa"),
     ).add_to(m)
-folium_st(m, width=None, height=500)
+folium_static(m, width=None, height=500)
 
 st.subheader("Major Decisions")
 for i, d in enumerate(khan["major_decisions"]):
